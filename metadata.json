@@ -1,0 +1,8 @@
+{
+  "name": " Runing Boy 3D",
+  "description": "An exhilarating 3D endless subway runner game featuring Runing Boy across 3 vivid multi-colored worlds with trains, hurdles, jetpacks, hoverboards, and coin magnets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

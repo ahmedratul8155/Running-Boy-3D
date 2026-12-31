@@ -1,0 +1,10 @@
+{
+  "appId": "com.runningboy.game",
+  "appName": "Running Boy",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#090d16"
+  }
+}
